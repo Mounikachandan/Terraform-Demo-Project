@@ -4,7 +4,6 @@ Pre Steps:
    unzip awscliv2.zip
    sudo ./aws/install
 
-   # Verify
    aws --version
    aws configure
    aws sts get-caller-identity #to test the connectivity
